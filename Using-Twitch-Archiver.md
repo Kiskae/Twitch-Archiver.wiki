@@ -12,7 +12,7 @@ Please keep the following things in mind:
 
 # Using the tool
 
-1. Download the latest release from: <https://github.com/Kiskae/Twitch-Archiver/releases> (Latest version is ```1.5```)
+1. Download the latest release from: <https://github.com/Kiskae/Twitch-Archiver/releases> (Latest version is ```1.6```)
   * The tool requires Java 7 or higher to run and can simply be double-clicked to execute
 2. In order to prove you access, as well as tell Twitch you’re legit, you need to provide an oauth token. (Basically a secure password replacement that hides your password from the tool)
   * You can use this site to get such a token: [TwitchApps](http://www.twitchapps.com/tmi/)
