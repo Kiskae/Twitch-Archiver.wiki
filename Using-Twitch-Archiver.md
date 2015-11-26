@@ -46,6 +46,9 @@ Twitch has two different VoD systems, you can see which one your account uses by
 The FFmpeg command to merge files together is:
 ```ffmpeg -f concat -i ffmpeg-concat.txt -bsf:a aac_adtstoasc -c copy out.mp4```
 
+**NOTE**: Twitch has changed their storage format and the above command probably will no longer work. A new version of the tool is in development but this version can be used if the following command is used:
+```ffmpeg -i "concat:<file1>|<file2>" -bsf:a aac_adtstoasc -c copy out.mp4``` where the <file*> part is each file in the `ffmpeg-concat.txt` file.
+
 This command needs to be run inside the folder containing the video fragments and ```ffmpeg-concat.txt``` file
 
 Peculiarities:
