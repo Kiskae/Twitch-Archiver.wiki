@@ -12,11 +12,13 @@ Please keep the following things in mind:
 
 # Using the tool
 
-1. Download the latest release from: <https://github.com/Kiskae/Twitch-Archiver/releases> (Latest version is ```2.0```)
+1. Download the latest release from: <https://github.com/Kiskae/Twitch-Archiver/releases> (Latest version is ```2.1```)
   * The tool requires Java 8 or higher to run and can simply be double-clicked to execute
-2. In order to prove you access, as well as tell Twitch you’re legit, you need to provide an oauth token. (Basically a secure password replacement that hides your password from the tool)
-  * You can use this site to get such a token: [TwitchApps](http://www.twitchapps.com/tmi/)
-  * _Note for those concerned with security, the above mentioned website is used to generate oauth tokens for remote twitch chat log-in, it does not have permission to access private or broadcasting information. The Twitch-Archiver tool never saves your oauth token._
+2. In order to prove you access, as well as tell Twitch you’re legit, use one of the following buttons on the `OAuth` panel:
+  * **Authorize**: Follow the instructions on the popup dialog, which send the user to Twitch to authorize access. The application requests no access besides being able to see who the user who authenticated is, so the authorization cannot be used to change anything about the account. After authorizing the app you will be redirected to a blank page (or an error page) and you can finish the process by copying the URL into the aforementioned dialog.
+    * Once you have been authorized you can **Export** the data to a file on your computer which the **Import** action can use to access the account without going through the entire authentication process again. This file can also be shared with other users to allow them to use this tool with your account.
+  * **Import**: Use a previously created `.oauth` to authorize the user. Revoking access from the application will also break any associated `.oauth` files.
+  * _Access can be revoked by hitting the `disconect` option listed under **Twitch Archiver** here: https://www.twitch.tv/settings/connections_
 3. After a successful log-in the tool will show the channel associated with the oauth token.
   Select a limit of how many videos you want it to go back for and where to download the files to.
   * If you've previously downloaded videos, selecting the same folder will allow for downloads to resume
