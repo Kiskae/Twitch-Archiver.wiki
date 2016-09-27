@@ -12,7 +12,7 @@ Please keep the following things in mind:
 
 # Using the tool
 
-1. Download the latest release from: <https://github.com/Kiskae/Twitch-Archiver/releases> (Latest version is ```2.1.2```)
+1. Download the latest release from: <https://github.com/Kiskae/Twitch-Archiver/releases> (Latest version is ```2.1.3```)
   * The tool requires Java 8 or higher to run and can simply be double-clicked to execute
 2. In order to prove you access, as well as tell Twitch you’re legit, use one of the following buttons on the `OAuth` panel:
   * **Authorize**: Follow the instructions on the popup dialog, which send the user to Twitch to authorize access. The application requests no access besides being able to see who the user who authenticated is, so the authorization cannot be used to change anything about the account. After authorizing the app you will be redirected to a blank page (or an error page) and you can finish the process by copying the URL into the aforementioned dialog.
